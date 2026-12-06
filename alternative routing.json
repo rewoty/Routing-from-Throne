@@ -96,6 +96,14 @@
         "Hollow Knight Silksong.exe"
       ],
       "type": "simple_process_name_bypass"
+    },
+    {
+     "action": "reject",
+     "name": "Simple Address Block",
+     "rule_set": [
+       "geosite-category-ads-all"
+     ],
+     "type": "simple_address_block"
     }
   ],
   "v": 1
