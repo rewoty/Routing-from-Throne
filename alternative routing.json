@@ -39,7 +39,7 @@
         "braintreegateway.com",
         "braintree-api.com",
         "adyen.com"
-      ]",
+      ],
       "name": "Simple Address Proxy",
       "outbound": "proxy",
       "type": "simple_address_proxy"
